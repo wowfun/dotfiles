@@ -1,0 +1,8 @@
+if [ -n "${ZSH_VERSION:-}" ]; then
+  _dotfiles_dir=${${(%):-%x}:A:h}
+else
+  _dotfiles_dir=$(dirname -- "${BASH_SOURCE[0]}")
+fi
+. "$_dotfiles_dir/shell/env.sh"
+. "$_dotfiles_dir/shell/aliases.sh"
+unset _dotfiles_dir
